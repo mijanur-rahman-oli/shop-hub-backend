@@ -135,5 +135,5 @@ app.use((err, req, res, next) => {
   });
 });
 
-// Export for Vercel
+// Export for Vercel serverless
 export default app;
